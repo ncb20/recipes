@@ -3,4 +3,4 @@ List of ingredients
 2 chillis
 1 lime
 salt
-
+chilli flakes
