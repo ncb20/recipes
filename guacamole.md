@@ -4,3 +4,4 @@
 2 chillis
 3 avacados
 onions and mango optional
+chilli flakes
